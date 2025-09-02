@@ -5,7 +5,7 @@
     <style>
       body {
         font-family: sans-serif;
-        font-size: 3.5mm;
+        font-size: 3.2mm;
       }
       table {
         border-spacing:0;
@@ -15,8 +15,29 @@
         height: 18mm;
       }
       td {
-        width: 35mm;
-        border: solid .2mm black;
+        border-top: solid .2mm black;
+        border-bottom: solid .2mm black;
+      }
+      td.spacer {
+        border: none;
+      }
+      col.left {
+        width: 32mm;
+        text-align: left
+      }
+      col.left img {
+        float: left;
+      }
+      col.right {
+        width: 32mm;
+        text-align: right
+      }
+      col.right img {
+        float: right;
+      }
+      col.middle {
+        width: 18mm;
+        border: none;
       }
       img {
         height: 1em;
@@ -27,10 +48,14 @@
   </head>
   <body>
     <table>
+      <col class="left"/>
+      <col class="middle"/>
+      <col class="right"/>
       <tr>
         <td>
-          <img src="refrigerador.png"> Geladeira
+          <img src="fridge.png"> Geladeira
         </td>
+        <td class="spacer" rowspan="999">
         <td>
           <img src="plug.png"> Sala, Escritório, Quarto, Corredor, Sacada, Banheiro Social
         </td>
@@ -49,7 +74,7 @@
         <td>
           <img src="plug.png"> Área de Serviços
           <br>
-          <img src="washer.png"> Máquina de Lavar
+          <img src="washing-machine.png"> Máquina de Lavar
           <br>
           <img src="water-heater.png"> Aquecedor de Água
         </td>
@@ -62,14 +87,12 @@
 
       <tr>
         <td rowspan="2">
-          <img src="stove.png"> Fogão
+          <img src="stove.png"> Forno, Fogão
           <br>
-          <img src="oven.png"> Forno
-          <br>
-          <img src="dish-washer.png"> Lava-louças
+          <img src="dishes.png"> Lava-louças
         </td>
         <td rowspan="2">
-          <img src="air conditioning.png"> Ar Condicionado
+          <img src="air-conditioner.png"> Ar Condicionado
         </td>
       </tr>
 
@@ -83,8 +106,8 @@
       </tr>
 
       <tr>
-        <td rowspan="2" bgcolor="#FDD">
-          <img src="energetic.png"> Chave Geral
+        <td rowspan="2" bgcolor="#EEE">
+          <img src="energy.png"> Chave Geral
         </td>
       </tr>
 
